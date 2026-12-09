@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="119dd659-15c9-4144-a65f-fa57ffe03ce1">
+  <name>ЯндексМузыкаСлужебный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Яндекс Музыка: служебные функции</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f09e2de9-ff7b-47ab-9749-d9dd152bf40d">
+  <producedTypes>
+    <refType typeId="cf6d05e7-0293-4d81-a52d-5c7ae99d4140" valueTypeId="9633de0e-2cb7-41ce-a12e-b169721b04fc"/>
+    <listType typeId="25871b40-fd53-4af6-a653-18c74b9f5afd" valueTypeId="fa732b4d-e859-4b6b-82aa-d16073807322"/>
+    <managerType typeId="372635d5-2da1-4ad2-828a-58fcd57af98f" valueTypeId="7a8a23b0-7399-40b8-bb78-17d98175cc6a"/>
+  </producedTypes>
+  <name>СтатусыСинхронизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы синхронизации</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="1f240cd5-cfee-46d9-881f-85cbce00f0dd">
+    <name>Выполняется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполняется</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2ec9fee5-9556-4804-b9c7-370097fed2f5">
+    <name>Успешно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Успешно</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b2a1c37a-9b3d-4968-ad3a-b0be590e0b4f">
+    <name>Ошибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

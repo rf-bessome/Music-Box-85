@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9fd923cd-f669-499c-b35c-4213f958b322">
+  <producedTypes>
+    <managerType typeId="1f91ecb8-f663-4745-9f68-0c6a9f8f1865" valueTypeId="625b6570-df10-47f7-91e6-a1cdfef58da3"/>
+    <valueManagerType typeId="5ad9cbea-a9c0-4cf0-9764-528112350c1a" valueTypeId="a02065a1-5939-4409-8537-34bd67f0ea54"/>
+    <valueKeyType typeId="6b3343e2-5936-4914-a4fa-b6370f76ccd6" valueTypeId="6c82d26c-c83a-4a99-8ff2-2bcfd88fe355"/>
+  </producedTypes>
+  <name>ТокенЯндексМузыки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Токен Яндекс Музыки</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>300</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10735d82-d63e-4527-870d-74f244abdc9c">
+  <name>УправлениеМузыкойКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управление музыкой: клиентские функции</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

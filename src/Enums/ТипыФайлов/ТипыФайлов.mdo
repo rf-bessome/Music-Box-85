@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dc8be93b-6aa3-417a-9ead-6e5cdd05849c">
+  <producedTypes>
+    <refType typeId="49081999-9e66-490b-9db5-2766df3ace83" valueTypeId="53ff43eb-5a5d-4494-a43a-858dbc5eb759"/>
+    <listType typeId="7e0725cf-2c92-4b58-aa82-05326b2e3d58" valueTypeId="e1d873b7-7885-4649-b2ad-cb0c17193c1c"/>
+    <managerType typeId="98b069c2-58b5-45ea-8f05-aab11e818e2c" valueTypeId="79d196e0-bad9-42f6-9765-073adac6d982"/>
+  </producedTypes>
+  <name>ТипыФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы файлов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="e0be91b2-b240-491f-b6fb-792f5ee889e5">
+    <name>Аудио</name>
+    <synonym>
+      <key>ru</key>
+      <value>Аудио</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="192194f7-5660-4fd1-9e76-05282ac61bf6">
+    <name>Обложка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обложка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="98c4da93-adf7-4bac-ac14-6573a52e4675">
+    <name>Текст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ce72d099-c822-4756-a784-294c19ee26dd">
+  <producedTypes>
+    <managerType typeId="9e9ba194-624b-41ee-93f3-aa4997a3ea4b" valueTypeId="7457eb5d-9e3d-4114-86b8-bffdb47435af"/>
+    <valueManagerType typeId="bcd8ecee-d5c4-474f-8b25-2760f78a4ada" valueTypeId="aa1171c6-941f-4bf7-81d3-3a1414bdf71b"/>
+    <valueKeyType typeId="ff3c0dd4-dd32-4846-894c-e247ccbaefb5" valueTypeId="feab0914-6bf4-4c0b-ac90-0abd0db52237"/>
+  </producedTypes>
+  <name>КачествоАудиоЗагрузки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Качество аудио при загрузке</value>
+  </synonym>
+  <type>
+    <types>EnumRef.КачествоАудио</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

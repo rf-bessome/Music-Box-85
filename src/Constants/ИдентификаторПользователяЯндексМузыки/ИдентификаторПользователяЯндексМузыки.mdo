@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3b24030d-2d2f-4bd7-868f-6aab9d06def8">
+  <producedTypes>
+    <managerType typeId="2c19477e-5b8e-418e-b31b-1e1057eb3edb" valueTypeId="ad865a4f-11cd-4760-9890-ffcf282930a8"/>
+    <valueManagerType typeId="7e112667-f97a-42ae-8473-b8ca265893c7" valueTypeId="e035a46f-a580-413f-b646-449ad6509d82"/>
+    <valueKeyType typeId="04a986ab-ce1d-4d19-9e21-bdb3533144c3" valueTypeId="08884d51-6014-4b17-ad05-741866b34552"/>
+  </producedTypes>
+  <name>ИдентификаторПользователяЯндексМузыки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Идентификатор пользователя Яндекс Музыки</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>20</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

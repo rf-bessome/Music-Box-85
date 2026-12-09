@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4dedefc5-4550-4878-9037-fbc149269f52">
+  <producedTypes>
+    <managerType typeId="3f15cced-10e5-4784-b060-a1fafb4d7d9b" valueTypeId="d735ffbc-a648-4bd9-8edf-5c3b15e059e4"/>
+    <valueManagerType typeId="93abaee3-acbe-4750-92be-2598587c5c4b" valueTypeId="fbcd94bf-baf8-4f73-b621-ec6465e54682"/>
+    <valueKeyType typeId="e2f8f0e8-bfaa-48e9-85e7-1dc070eb8b12" valueTypeId="d3da618e-4163-43e6-bf16-1c2ef30e6bc0"/>
+  </producedTypes>
+  <name>ИдентификаторУстройстваOAuth</name>
+  <synonym>
+    <key>ru</key>
+    <value>Идентификатор устройства OAuth</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>40</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb5c9b75-f440-4236-9c54-7e3b6ad33609">
+  <producedTypes>
+    <objectType typeId="dcf2d11f-d200-4eb5-b3d3-85a8eff8eea0" valueTypeId="f03650b5-6666-4894-a6c0-ecda3fa25090"/>
+    <refType typeId="eae183d2-616c-4af5-83b2-d3a7563777be" valueTypeId="72627141-cde7-44b1-9d12-6b8adad922b9"/>
+    <selectionType typeId="5afa849f-fbc0-4aba-96a0-abf905cd8c16" valueTypeId="6156ae09-656f-4f20-a0d9-89504f4617e4"/>
+    <listType typeId="8b39ccd8-ae6b-4367-9cae-09444d00fce4" valueTypeId="d51bcaf3-723d-46a8-bf04-4e9d2a49cb42"/>
+    <managerType typeId="2dc9cd0d-775b-4afd-aa5c-baae5fbb7724" valueTypeId="ff11aa28-0166-43c3-863f-e3810c187d7c"/>
+  </producedTypes>
+  <name>Артисты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Артисты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Артист</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Артисты</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Catalog.Артисты.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="62fddbc3-9742-423d-a2c6-eb6c09730134">
+    <name>ИдентификаторЯндекс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор в Яндекс Музыке</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="287a230b-cbf3-4e88-a696-ae7ecebe8c9f">
+    <name>ОбложкаURI</name>
+    <synonym>
+      <key>ru</key>
+      <value>URI обложки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3a44739b-eae6-43fd-aebc-19b2d5e8e240">
+    <name>ФайлОбложки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл обложки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Файлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6194fa19-3223-4dea-8497-cb6f1a8ff848">
+    <name>Жанры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Жанры</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="409399d8-08e0-4b7c-a94e-44d162cba131">
+    <name>Страны</name>
+    <synonym>
+      <key>ru</key>
+      <value>Страны</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="541102d8-a82b-4b00-bba7-c9eba93b3729">
+    <name>Различные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Различные</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f8773077-1a3e-44bf-bfb5-26f1265ae529">
+    <name>Доступен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доступен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4917d358-41a3-4878-8ea8-8cc8599874d7">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1015b928-a04f-4f60-ad97-3825f36f90b3">
+    <name>ИсходныеДанныеJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходные данные (JSON)</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1644be9b-dbf5-495c-8bdf-c48d74a06273">
+    <name>ДатаСинхронизации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата синхронизации</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="e7749ab3-8d1a-4663-aa6c-8b47bcc54c3d">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Артисты</value>
+    </synonym>
+  </forms>
+</mdclass:Catalog>

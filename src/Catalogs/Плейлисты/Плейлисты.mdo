@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3d23d6cd-b64c-475e-b2bb-df339925c5ce">
+  <producedTypes>
+    <objectType typeId="7ddba2ec-89d0-44f9-8a86-63822f8a7f58" valueTypeId="2ddaa51f-4e40-4ae4-b74b-08cf2aaa1bf5"/>
+    <refType typeId="009feec0-f96c-4710-b72b-334b26b2d740" valueTypeId="af066a91-c8fe-427f-9e1e-a369e433f9a5"/>
+    <selectionType typeId="0155d14f-c15a-4a2c-a7de-65336d599687" valueTypeId="913e347c-84f5-41c8-a7f0-ff44402a28ab"/>
+    <listType typeId="10ed4aa0-ceb4-48d4-95f7-cfdd1b3425f8" valueTypeId="e9bb74ea-a609-40d9-830c-16fc71a9c929"/>
+    <managerType typeId="5c420503-4cb2-466c-af28-c8b0da079b3c" valueTypeId="beed6eef-b1d4-4b64-8933-0185deaa4c57"/>
+  </producedTypes>
+  <name>Плейлисты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Плейлисты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Плейлист</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Плейлисты</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Catalog.Плейлисты.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="fe4da274-8785-40b2-b0f3-9093157b1893">
+    <name>ИдентификаторЯндекс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор в Яндекс Музыке</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e8c6e22b-739e-4908-a376-79b87c98178d">
+    <name>ВладелецUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>UID владельца</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cdfaad8b-8d41-4822-b85a-751f88dcefff">
+    <name>ВладелецИмя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя владельца</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b6542e52-d7b4-41d4-929c-8226744212c8">
+    <name>КоличествоТреков</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество треков</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5526b3ba-d02c-4558-9448-974c982b6981">
+    <name>ДлительностьМС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Длительность, мс</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="12abe1e9-e521-48f1-84d3-4eb25f9b5c58">
+    <name>ОбложкаURI</name>
+    <synonym>
+      <key>ru</key>
+      <value>URI обложки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0a6683b9-91d2-4c9c-91ba-b511369f4b16">
+    <name>ФайлОбложки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл обложки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Файлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="79279125-1fdf-443a-a64a-b78c4a8d2993">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="463d4df1-fdc8-4739-93af-d608e80faacf">
+    <name>Видимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Видимость</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="632ddee4-5209-48e4-b1e1-91c315eb3085">
+    <name>ДатаСоздания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата создания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d47727ef-b488-4892-963f-31cac3bcc4b8">
+    <name>ДатаИзменения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата изменения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="20a3581d-42ab-4717-8c0e-5780c9a60f17">
+    <name>Ревизия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ревизия</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3f42d3b5-fc66-4796-92fe-f2b6a8c51399">
+    <name>Snapshot</name>
+    <synonym>
+      <key>ru</key>
+      <value>Snapshot</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6cd92438-ffb1-4aa0-8ffa-f8ad53925f6d">
+    <name>ВИзбранном</name>
+    <synonym>
+      <key>ru</key>
+      <value>В избранном</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="78b626b6-d5c1-49f9-accf-638a6741540f">
+    <name>ДатаДобавленияВИзбранное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата добавления в избранное</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cee87932-0e7e-4a47-b218-094c03654f00">
+    <name>ИсходныеДанныеJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходные данные (JSON)</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="123be5b0-c76b-41a4-833e-4389d84ae161">
+    <name>ДатаСинхронизации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата синхронизации</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="816d228f-c306-4419-9036-eb1ff5842a61">
+    <producedTypes>
+      <objectType typeId="758925d0-293a-4eab-bfc0-31ec02123210" valueTypeId="0b63f653-7823-468f-a5ce-600196de155f"/>
+      <rowType typeId="45e27505-6c1e-45c5-b2a2-389cfac65617" valueTypeId="9c9af819-f3e1-43da-94e2-ee62f81913b0"/>
+    </producedTypes>
+    <name>ТрекиПлейлиста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Треки плейлиста</value>
+    </synonym>
+    <attributes uuid="296e043b-2eeb-449d-9ad1-6aa00d060d16">
+      <name>Трек</name>
+      <synonym>
+        <key>ru</key>
+        <value>Трек</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Треки</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="244342a2-7a26-4f88-b17b-ee6557d7cbd5">
+      <name>ИдентификаторЯндекс</name>
+      <synonym>
+        <key>ru</key>
+        <value>Идентификатор в Яндекс Музыке</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>40</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="18860da3-c5a4-42d0-afdd-e04587179448">
+      <name>Позиция</name>
+      <synonym>
+        <key>ru</key>
+        <value>Позиция</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>5</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="ce1b1b55-b49e-4e77-a6df-9dc8594586b8">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Плейлисты</value>
+    </synonym>
+  </forms>
+</mdclass:Catalog>

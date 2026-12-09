@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e64574c5-d5d4-4291-8aa3-8d04f1b98a19">
+  <name>УправлениеМузыкой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управление музыкой</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Треки</content>
+  <content>Catalog.Альбомы</content>
+  <content>Catalog.Артисты</content>
+  <content>Catalog.Плейлисты</content>
+  <content>Catalog.Файлы</content>
+  <content>Catalog.ТомаХраненияФайлов</content>
+  <content>DataProcessor.СинхронизацияЯндексМузыки</content>
+  <content>InformationRegister.СостояниеСинхронизации</content>
+</mdclass:Subsystem>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6115d252-8d02-45f2-a32e-28cb672ab80d">
+  <producedTypes>
+    <managerType typeId="7b0b5472-252e-4a16-a3ac-9ca944f5177b" valueTypeId="2dc03cc5-5935-4d5a-9629-8cda3cf7c26d"/>
+    <valueManagerType typeId="a76ef7fc-83ea-40d0-95f1-c23e6b2de89d" valueTypeId="fc0e3557-fe30-48a5-a2ba-6f3a81431610"/>
+    <valueKeyType typeId="c5a7397b-3f27-4ad7-9083-7707efae97ac" valueTypeId="bd5f0564-3ee7-4d7c-95fe-afd1b63b3267"/>
+  </producedTypes>
+  <name>ХранитьФайлыВТомах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Хранить файлы в томах на диске</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

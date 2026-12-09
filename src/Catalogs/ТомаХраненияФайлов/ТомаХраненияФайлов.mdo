@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c21a65c-813c-41fa-9921-514a8ee16342">
+  <producedTypes>
+    <objectType typeId="bfc876d4-eae9-4460-9887-5af7826a0ec9" valueTypeId="7c40f8ba-f7cd-476e-9a8f-067f9f905244"/>
+    <refType typeId="98f94b3c-5cc8-42ed-b1a1-a397c7c6af70" valueTypeId="5717a132-10a9-4f35-a2f9-0890d48a563f"/>
+    <selectionType typeId="bdde8460-fb3b-4902-ae02-3dcc1b2c68b3" valueTypeId="24097ede-973e-4b27-9d6d-530d151f82dc"/>
+    <listType typeId="fcfa3a5c-d9e9-4685-82f8-012abbf51f4e" valueTypeId="eb7186fa-c5f0-4429-847e-d18929327ee7"/>
+    <managerType typeId="4c09ea80-02d2-457f-83ea-0b4fe9354afb" valueTypeId="17f6a61a-7012-43c3-bbe8-9767d066fc55"/>
+  </producedTypes>
+  <name>ТомаХраненияФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тома хранения файлов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Том хранения файлов</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Тома хранения файлов</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Catalog.ТомаХраненияФайлов.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="c66f510c-c274-49cb-81f1-4536f2d88cd1">
+    <name>ПутьWindows</name>
+    <synonym>
+      <key>ru</key>
+      <value>Путь Windows</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d8809e25-b30c-4812-8198-4caf89d1f52f">
+    <name>ПутьLinux</name>
+    <synonym>
+      <key>ru</key>
+      <value>Путь Linux</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a1f0f773-fc3f-43a9-9e02-7115e4205101">
+    <name>Порядок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порядок заполнения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6350d7c5-1f17-4f08-a184-dcff25701dc4">
+    <name>ПределБайт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предел, байт</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="48104946-d3d7-4efe-ab29-e070b2e3340a">
+    <name>ТекущийРазмерБайт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущий размер, байт</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="89b40d87-5af4-4ba1-9d37-96b7a52b90f0">
+    <name>Активен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6d7260b4-e661-47e6-887f-025799311da6">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="02abae75-7ae2-4c12-aba9-d160e48b0665">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тома хранения файлов</value>
+    </synonym>
+  </forms>
+</mdclass:Catalog>

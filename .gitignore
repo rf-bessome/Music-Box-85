@@ -1,0 +1,7 @@
+# Служебные файлы ОС
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Локальные настройки IDE
+.settings/
