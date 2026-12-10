@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e53d6b2c-ed2c-40da-9cb4-5d2951c2a679">
+  <producedTypes>
+    <managerType typeId="6674b4f4-119b-419e-a394-25ad423bda63" valueTypeId="f02c58f4-c4bf-4bb1-8bc2-cdc9f15b6454"/>
+    <valueManagerType typeId="e8d15876-ec05-4cf1-8d65-66c0c81164fc" valueTypeId="99678e06-7802-43e9-9f04-cbea9db5b536"/>
+    <valueKeyType typeId="5abd606b-8927-4504-8219-7c114b02f7d2" valueTypeId="1463ccd6-5632-42dc-8934-e93931e68337"/>
+  </producedTypes>
+  <name>OAuthClientID</name>
+  <synonym>
+    <key>ru</key>
+    <value>OAuth Client ID</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

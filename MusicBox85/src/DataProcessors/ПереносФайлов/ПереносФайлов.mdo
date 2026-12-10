@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9ef5dd5e-1f26-4187-90a0-a3ac7aaabc1d">
+  <producedTypes>
+    <objectType typeId="7b3ed2a1-e3a6-4cc4-815e-5ba48e765997" valueTypeId="5f86a37e-45a0-4f65-b991-fafb3cb8d2a1"/>
+    <managerType typeId="0bcb3579-322c-4994-834b-646d0b4810e2" valueTypeId="84f2b3ce-7bf9-4586-a591-4902cb1bf3ac"/>
+  </producedTypes>
+  <name>ПереносФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перенос файлов</value>
+  </synonym>
+  <defaultForm>DataProcessor.ПереносФайлов.Form.Форма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <explanation>
+    <key>ru</key>
+    <value>Перенос файлов в тома хранения файлов</value>
+  </explanation>
+  <attributes uuid="eca4f8a4-7a99-44f9-8a89-d235db3f4228">
+    <name>Источник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТомаХраненияФайлов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameters>
+      <name>Отбор.ВидТомаХраненияФайлов</name>
+      <value xsi:type="core:ReferenceValue">
+        <value>Enum.ВидыХраненияФайлов.EnumValue.ОперационноеХранение</value>
+      </value>
+    </choiceParameters>
+  </attributes>
+  <attributes uuid="a18a874c-0fb0-4de8-9160-a3d193db9b68">
+    <name>Приемник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приемник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТомаХраненияФайлов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameters>
+      <name>Отбор.ВидТомаХраненияФайлов</name>
+      <value xsi:type="core:ReferenceValue">
+        <value>Enum.ВидыХраненияФайлов.EnumValue.ОперационноеХранение</value>
+      </value>
+    </choiceParameters>
+  </attributes>
+  <attributes uuid="f391cb26-9c45-4c05-bdd1-cf1cea47ac4d">
+    <name>ЗапускатьОчисткуВнешнегоИсточника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запускать очистку внешнего источника</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Включает очистку двоичных данных источника после переноса. При переносе в несколько приемников очистку можно отложить и выполнить один раз после завершения всех переносов штатной обработкой &quot;Управление хранилищем двоичных данных&quot;.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="e2b2b59f-5c8f-45a2-8f43-2837636a63df">
+    <producedTypes>
+      <objectType typeId="c0462692-5d25-4028-9a4c-eaf5da38fc35" valueTypeId="055574f5-edab-4e00-bca9-41b0666a89fb"/>
+      <rowType typeId="25284f4d-01ce-40f6-91dd-06019be14337" valueTypeId="5975fb58-4c94-48ea-b573-95a2a5af0445"/>
+    </producedTypes>
+    <name>СводкаПоИсточнику</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сводка по источнику</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="c4b13c52-386e-4979-a468-fbe9f4275969">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="3c87a583-235c-499a-9189-6b747d304f2e">
+      <name>Размер</name>
+      <synonym>
+        <key>ru</key>
+        <value>Размер</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="a0eb7640-743a-4b94-8058-c429ecf2fd71">
+      <name>РазмерПредставление</name>
+      <synonym>
+        <key>ru</key>
+        <value>Размер представление</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="194bc614-a854-4632-b995-1b043a2fe261">
+      <name>Расширение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Расширение</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="098b9be9-d1da-4205-9412-7cfe82ecd2c2">
+      <name>ВидВладельца</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид владельца</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="81dedd36-b743-48d9-b815-68a69cf95b9a">
+      <name>ВидФайла</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид файла</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="1c15a514-4427-4df2-85af-124df92f0633">
+      <name>ИдентификаторВладельца</name>
+      <synonym>
+        <key>ru</key>
+        <value>Идентификатор владельца</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="1a354069-07ea-40e0-bbac-e1b6232750c2">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="df31548b-0b8e-412b-999a-761970ae3c23">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="05135747-43e7-4b61-bc30-57b3289ea923">
+    <name>МакетОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет отчета</value>
+    </synonym>
+  </templates>
+  <commands uuid="6d63728d-3384-4131-b890-1b82d14a04b7">
+    <name>ПереносФайлов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перенос файлов</value>
+    </synonym>
+    <group>ActionsPanelTools</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

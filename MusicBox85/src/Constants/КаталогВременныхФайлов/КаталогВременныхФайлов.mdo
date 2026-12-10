@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5dfecd4d-f917-4256-a45f-f68d124319a1">
+  <producedTypes>
+    <managerType typeId="1a9c87a9-b50e-4d2c-be81-b7d7df565932" valueTypeId="7b47a4f0-0c2a-4f38-9916-a5b9eb521092"/>
+    <valueManagerType typeId="0eee139e-b300-4f53-9b65-23367e3130a3" valueTypeId="c4e147a1-03bb-4b2b-8cf3-d4601f4f11cd"/>
+    <valueKeyType typeId="b635ba97-0c4a-4a13-9f5e-f4e34e7ca531" valueTypeId="5e36d9d6-b2b0-4460-83a5-6c6d4a3ab2c2"/>
+  </producedTypes>
+  <name>КаталогВременныхФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каталог временных файлов</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>300</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

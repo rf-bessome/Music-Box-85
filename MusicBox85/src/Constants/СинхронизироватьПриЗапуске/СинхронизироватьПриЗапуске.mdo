@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a4680852-0a7d-4c20-986e-375393d9b577">
+  <producedTypes>
+    <managerType typeId="23ea1314-79c5-476c-8c40-2c0adbce25e7" valueTypeId="b92953f4-8b23-42ae-8eaf-8ce784ab7f10"/>
+    <valueManagerType typeId="d9a8f37e-61fe-46af-a3ba-1b873bf2ca99" valueTypeId="8a587929-da38-4921-a0d6-fe384341f0df"/>
+    <valueKeyType typeId="c427e1f6-77a9-4fd2-89cd-c66747e2a0c5" valueTypeId="82630fd0-55e6-4ca1-a4be-cd0e106199b9"/>
+  </producedTypes>
+  <name>СинхронизироватьПриЗапуске</name>
+  <synonym>
+    <key>ru</key>
+    <value>Синхронизировать при запуске</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

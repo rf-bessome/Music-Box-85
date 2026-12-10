@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8181f3c3-025a-4b1e-bdb1-cb83bcaa9aac">
+  <producedTypes>
+    <selectionType typeId="a1076dc4-5727-46b4-9495-5674f1b869c0" valueTypeId="00a587e8-045c-43d1-b029-e9df40777b8f"/>
+    <listType typeId="985efdfb-af61-42ca-8c33-b7e92bf9748d" valueTypeId="d7ee1e1d-ee35-45ef-b5d7-a0d1fa99c05b"/>
+    <managerType typeId="3ff9de81-3a3d-4d26-96a9-43596c7ea68b" valueTypeId="21a8e2de-23d1-4ef9-a3cd-82175cf768b7"/>
+    <recordSetType typeId="46b1302f-37ef-4c8a-a3d1-10e2c2fcefd5" valueTypeId="46c16217-4439-4cd7-b91e-ade4b3df61d9"/>
+    <recordKeyType typeId="2b0764ee-2946-4e2c-b7d0-d6bb71864daf" valueTypeId="8a1726e0-7f3a-4bb8-b9d2-1e559e2afffd"/>
+    <recordType typeId="7a925205-563a-4e27-9614-0d75c521e620" valueTypeId="793fb353-bc69-4241-8820-f1af4490258f"/>
+    <recordManagerType typeId="8027ceb7-d102-4570-8902-dc9b82d1c835" valueTypeId="3e9ce3e9-f146-4f9e-8bda-1bb4471be35c"/>
+  </producedTypes>
+  <name>ЖурналСинхронизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Журнал синхронизации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>запись журнала синхронизации</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>журнал синхронизации</value>
+  </listPresentation>
+  <resources uuid="4e974cd0-b016-41c0-976e-17ec3f183ca2">
+    <name>Уровень</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уровень</value>
+    </synonym>
+    <type>
+      <types>EnumRef.УровниЖурнала</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="70daa1f7-2990-408c-bd90-4751afc0f086">
+    <name>Сообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="421edbd2-aaf9-4a88-9ec0-c62d6e181c6f">
+    <name>ОбъектОписание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="5519640b-8e0b-4c5a-8033-41367c50f3dd">
+    <name>ДатаВремя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата и время</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="bdfc8528-2713-4362-9058-cd3cfbf2a449">
+    <name>Область</name>
+    <synonym>
+      <key>ru</key>
+      <value>Область</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ОбластиСинхронизации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

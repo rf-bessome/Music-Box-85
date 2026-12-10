@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="84d3fd8c-1ee0-467e-96e9-f3f5614e42fb">
+  <name>ПоменятьМестами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поменять местами</value>
+  </synonym>
+</mdclass:CommonPicture>

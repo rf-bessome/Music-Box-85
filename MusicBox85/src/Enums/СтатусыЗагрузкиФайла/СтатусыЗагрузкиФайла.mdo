@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="48c51c79-d6e1-4c4d-8ba1-6cf96175c26a">
+  <producedTypes>
+    <refType typeId="be691553-5db8-4a0c-a610-4aa58559930d" valueTypeId="1cf53c32-4f6a-4344-9676-e34205d2a955"/>
+    <listType typeId="00d4c9c6-1bd1-4a38-abd7-de414459a63a" valueTypeId="4215b58e-29f9-4e20-ab8f-c511313ae62e"/>
+    <managerType typeId="78ec94a5-e71d-4fbb-827c-43c9b6882783" valueTypeId="b9f4c8b2-47ed-4d46-82b7-5fbd0004b131"/>
+  </producedTypes>
+  <name>СтатусыЗагрузкиФайла</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы загрузки файла</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="b5d57cfc-ebf5-403c-af7a-c9643a058b55">
+    <name>НеЗагружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не загружен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="56730093-6e83-48c0-9ca2-7e3b3268335f">
+    <name>ВОчереди</name>
+    <synonym>
+      <key>ru</key>
+      <value>В очереди</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8587a21b-4d21-4262-834c-806b09635b6c">
+    <name>Загружается</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружается</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d3c41bdb-cf52-4177-9aa5-2df92cea3bb0">
+    <name>Загружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e116fa9d-678f-419d-8fb0-a5649e99c106">
+    <name>Ошибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e1390e34-c614-4592-9ff4-ab3a1ad41f88">
+    <name>Недоступен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Недоступен</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

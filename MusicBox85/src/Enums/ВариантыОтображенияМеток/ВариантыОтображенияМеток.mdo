@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f138caab-7fa6-46ca-8b63-f0924a3c844d">
+  <producedTypes>
+    <refType typeId="532e7bd2-57f5-472d-b388-8effc633a78f" valueTypeId="ce45bc84-1d54-4566-826b-452f67f1eff1"/>
+    <listType typeId="55a57603-99a0-49b0-8911-ec129d9e125b" valueTypeId="9c7e7925-3e5e-47fb-8db2-8e3f3165883d"/>
+    <managerType typeId="0cb0c9fb-b776-4d69-8f25-ee58af102935" valueTypeId="f8ac0779-47c6-4c42-bd4a-1e9601aad9c5"/>
+  </producedTypes>
+  <name>ВариантыОтображенияМеток</name>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Enum>

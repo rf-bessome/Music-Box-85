@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c2fde7db-7032-419e-b080-a4d23b5cdd17">
+  <producedTypes>
+    <selectionType typeId="4725ed64-0b38-4aee-a49c-9154915f3bfd" valueTypeId="9985d3f9-f66d-41be-bcf5-239706849399"/>
+    <listType typeId="58b56487-e3cd-4d5e-9dd3-eefb751214ca" valueTypeId="b7e9b2ec-62bf-4b9b-9e40-5c8e4a7b4723"/>
+    <managerType typeId="f5c470e9-7a44-443c-a420-105e8b05f3ab" valueTypeId="6af7569b-ee99-41d9-9d57-720ab769380b"/>
+    <recordSetType typeId="c0f6b82e-4f42-4dfb-a808-0732472bd1cf" valueTypeId="a689c800-3ad5-47a9-9a9f-40df04588ec4"/>
+    <recordKeyType typeId="e2f9762f-ab71-4d67-b7d4-f5a0deafee28" valueTypeId="821ad1e1-5e5a-47db-a912-594d6f5c5abd"/>
+    <recordType typeId="13166085-e4b4-4a59-a78a-55740b8fc2c0" valueTypeId="4e001d99-c22b-4262-96aa-fa98761dcc2a"/>
+    <recordManagerType typeId="fc53eaac-caf1-4011-bd02-860feb2c6384" valueTypeId="dab803ac-d3be-4b6b-8be0-e3502963101b"/>
+  </producedTypes>
+  <name>СостояниеСинхронизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояние синхронизации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>состояние синхронизации</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>состояния синхронизации</value>
+  </listPresentation>
+  <resources uuid="a8dc5bf3-91e0-40d3-a01f-c31aa1f4510d">
+    <name>Ревизия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ревизия</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ccb25470-c4a3-4f71-ae88-e7ded0a936f2">
+    <name>ДатаСинхронизации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата синхронизации</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="498c50ae-bfe3-4ffc-a393-17c0ff9eda1c">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыСинхронизации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="99c6f388-a711-4c8f-951d-b04efc2ca113">
+    <name>ТекстОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст ошибки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="4c2c7834-ebec-4c07-b807-259a74b35214">
+    <name>Выполняется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполняется</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="3dfd24e6-486e-45e5-b1cf-0306184abe59">
+    <name>Область</name>
+    <synonym>
+      <key>ru</key>
+      <value>Область</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ОбластиСинхронизации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

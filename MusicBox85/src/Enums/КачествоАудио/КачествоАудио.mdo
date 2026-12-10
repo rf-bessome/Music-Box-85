@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b93debb-4cc7-453c-8fb1-791bf997bc85">
+  <producedTypes>
+    <refType typeId="9ce056ab-451c-4fc2-987f-07f72b8d692f" valueTypeId="21cb7e28-5e22-42da-b7a7-6154e2cce5e0"/>
+    <listType typeId="d20696d9-037d-4210-932d-31134f381d7c" valueTypeId="e77720e5-02f4-4542-ae54-678aebddeee6"/>
+    <managerType typeId="42f3b370-7135-41ce-9a8a-6eb3b6f5e7d9" valueTypeId="eba93bc9-dbae-472d-bf50-0663b46b6c43"/>
+  </producedTypes>
+  <name>КачествоАудио</name>
+  <synonym>
+    <key>ru</key>
+    <value>Качество аудио</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d9e90a75-6214-4f2f-9172-ea5097f65655">
+    <name>MP3_320</name>
+    <synonym>
+      <key>ru</key>
+      <value>MP3 320</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="98292663-2417-4250-b716-e16d53e74c6d">
+    <name>MP3_192</name>
+    <synonym>
+      <key>ru</key>
+      <value>MP3 192</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bf85d93a-18ca-4d5b-88de-d5e3bc21cb71">
+    <name>MP3_128</name>
+    <synonym>
+      <key>ru</key>
+      <value>MP3 128</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="887bfd3d-631d-49cb-810e-686e681d4a2b">
+    <name>Любое</name>
+    <synonym>
+      <key>ru</key>
+      <value>Любое доступное</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

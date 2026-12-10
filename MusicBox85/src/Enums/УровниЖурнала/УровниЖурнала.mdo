@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0c3670a4-ed12-4ce7-a9e0-c37d1fc87658">
+  <producedTypes>
+    <refType typeId="3e657abe-b123-4c38-863d-5327f84cf0ea" valueTypeId="29e658d4-9150-4fd7-a75e-d8c686ffc035"/>
+    <listType typeId="356fa6a6-f535-4992-9d5f-7ccd687a7e8c" valueTypeId="0714c37a-70ab-4957-9632-df54302fd72f"/>
+    <managerType typeId="279f88e7-00fd-4f6a-8c90-7417ef36b687" valueTypeId="11248d97-8516-4169-8d58-42ccaa0ad54c"/>
+  </producedTypes>
+  <name>УровниЖурнала</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уровни журнала</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="706660fe-09af-4d55-a371-6e2970ce509d">
+    <name>Информация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Информация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="96714c36-20f1-4f58-83ac-a67fd27fb1ff">
+    <name>Предупреждение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предупреждение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="79c6de38-4d3d-44ca-ade1-3e9ccc310a13">
+    <name>Ошибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

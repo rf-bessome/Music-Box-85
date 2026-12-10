@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3b7961d-0790-46ba-b40b-eb42e4c69803">
+  <producedTypes>
+    <refType typeId="f3cc0527-8e6b-49a2-b554-b2b8ee712f9d" valueTypeId="57e8e190-2165-463b-84da-53b25b80f07c"/>
+    <listType typeId="42500b8b-23b8-4148-ba44-099b8442ebe3" valueTypeId="dae0f215-a714-46a9-adad-8161f69d96a5"/>
+    <managerType typeId="9821fb1a-f079-4958-aa9b-4c59761af308" valueTypeId="a6e1f2ec-335e-4657-bc41-c2e0f77a571e"/>
+  </producedTypes>
+  <name>ОбластиСинхронизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Области синхронизации</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="55428a5e-b8d4-4a8b-af6b-2906c7bba380">
+    <name>Артисты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Артисты</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="41874801-f5bf-4a37-8a21-55a7f95e7850">
+    <name>Альбомы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Альбомы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e07553b0-11dc-4edb-b2c5-4035819aaa4d">
+    <name>Треки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Треки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="de90ec5e-f072-4690-a850-d32d1cb2379a">
+    <name>Плейлисты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Плейлисты</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

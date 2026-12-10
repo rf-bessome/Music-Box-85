@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ca39913-80fd-46c2-83ef-e2bd8c232ef5">
+  <producedTypes>
+    <managerType typeId="240b9d59-6dac-4dd4-b76e-cc00bf225975" valueTypeId="62fc8284-47c6-4d5c-999e-f6bed7224de4"/>
+    <valueManagerType typeId="be51df6e-1d96-44d9-bde3-a9640f547e11" valueTypeId="35a57e17-b867-46ce-9c51-79a1e19cedf7"/>
+    <valueKeyType typeId="a70230ac-1a27-47df-9d52-119f89b1a77f" valueTypeId="0cd0260e-a146-4dda-b53c-143c5eb05b92"/>
+  </producedTypes>
+  <name>ИспользоватьДополнительныеРеквизитыИСведения</name>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

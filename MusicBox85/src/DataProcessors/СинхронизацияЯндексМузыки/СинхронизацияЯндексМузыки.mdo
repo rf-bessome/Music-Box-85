@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e817ee34-45e9-46dd-b463-df0a55eb467d">
+  <producedTypes>
+    <objectType typeId="02920b03-4458-48d5-a6f1-19e2cd1d94ee" valueTypeId="0adc592e-8e00-4b75-a233-9bdb4f4929a9"/>
+    <managerType typeId="62c851b6-19ca-4b2e-b159-b8d4670ea511" valueTypeId="0d12c8c9-f61b-4490-92cf-9f6b71838c0e"/>
+  </producedTypes>
+  <name>СинхронизацияЯндексМузыки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Синхронизация Яндекс Музыки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.СинхронизацияЯндексМузыки.Form.Форма</defaultForm>
+  <forms uuid="0854cbb5-20a1-44eb-adce-0073eab28f72">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Синхронизация Яндекс Музыки</value>
+    </synonym>
+  </forms>
+</mdclass:DataProcessor>

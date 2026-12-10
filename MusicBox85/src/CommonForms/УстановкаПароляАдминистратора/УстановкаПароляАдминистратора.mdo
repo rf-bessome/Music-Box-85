@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6f725034-b854-4956-b5c6-1490002b2be2">
+  <name>УстановкаПароляАдминистратора</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установка пароля администратора</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>
