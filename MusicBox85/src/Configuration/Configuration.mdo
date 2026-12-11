@@ -368,6 +368,7 @@
   <constants>Constant.ИдентификаторПользователяЯндексМузыки</constants>
   <constants>Constant.ИдентификаторУстройстваOAuth</constants>
   <constants>Constant.ИзвлекатьТекстыФайловНаСервере</constants>
+  <constants>Constant.ИмяУчетнойЗаписиЯндексМузыки</constants>
   <constants>Constant.ИнтервалСинхронизацииМинут</constants>
   <constants>Constant.ИспользоватьВнешнихПользователей</constants>
   <constants>Constant.ИспользоватьГруппыВнешнихПользователей</constants>
@@ -384,6 +385,7 @@
   <constants>Constant.КоличествоПотоковДлительныхОпераций</constants>
   <constants>Constant.КоличествоПотоковОбновленияДоступа</constants>
   <constants>Constant.КоличествоПотоковОбновленияИнформационнойБазы</constants>
+  <constants>Constant.ЛогинЯндексМузыки</constants>
   <constants>Constant.МаксимальныйРазмерФайла</constants>
   <constants>Constant.МаксимальныйРазмерФайлаОбластиДанных</constants>
   <constants>Constant.НастройкиВходаПользователей</constants>
@@ -421,6 +423,7 @@
   <constants>Constant.УдалитьНастройкиВходаПользователей</constants>
   <constants>Constant.ХранитьФайлыВТомах</constants>
   <constants>Constant.ХранитьФайлыВТомахНаДиске</constants>
+  <commonForms>CommonForm.АвторизацияЯндексМузыки</commonForms>
   <commonForms>CommonForm.ВосстановлениеПаролей</commonForms>
   <commonForms>CommonForm.ВходВПрограммуЗапрещен</commonForms>
   <commonForms>CommonForm.ВыборДействияПриОбнаруженииОтличийФайла</commonForms>

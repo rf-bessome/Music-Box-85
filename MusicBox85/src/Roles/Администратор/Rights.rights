@@ -525,4 +525,15 @@
 			<value>true</value>
 		</right>
 	</object>
+	<object>
+		<name>Configuration.MusicBox85</name>
+		<right>
+			<name>Administration</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>ThinClient</name>
+			<value>true</value>
+		</right>
+	</object>
 </Rights>
