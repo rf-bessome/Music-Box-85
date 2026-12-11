@@ -1,0 +1,4 @@
+﻿user_code=3eb4sy6d
+verification_url=https://ya.ru/device
+device_code=dadfb757cb9d478ea48d0a4171552dff
+expires_in=299
