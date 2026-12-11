@@ -199,6 +199,7 @@
   <roles>Role.Пользователь</roles>
   <roles>Role.СохранениеДанныхПользователя</roles>
   <roles>Role.ЧтениеВнешнихПользователей</roles>
+  <commonModules>CommonModule.АвтотестСинхронизации</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластера</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераCOM</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераRAS</commonModules>
