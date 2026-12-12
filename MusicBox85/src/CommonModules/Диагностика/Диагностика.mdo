@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5265ce17-a89d-408f-9284-e47877ba48d9">
+  <name>Диагностика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Диагностика</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

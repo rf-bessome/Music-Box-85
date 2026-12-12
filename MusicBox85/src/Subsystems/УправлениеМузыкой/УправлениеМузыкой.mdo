@@ -13,4 +13,6 @@
   <content>Catalog.Плейлисты</content>
   <content>DataProcessor.СинхронизацияЯндексМузыки</content>
   <content>InformationRegister.СостояниеСинхронизации</content>
+  <content>Catalog.Файлы</content>
+  <content>Catalog.ТомаХраненияФайлов</content>
 </mdclass:Subsystem>

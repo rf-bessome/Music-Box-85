@@ -15,6 +15,8 @@
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.АдминистраторСистемы</defaultRoles>
+  <defaultRoles>Role.ПолныеПрава</defaultRoles>
   <vendor>MusicBox</vendor>
   <version>1.0.0.1</version>
   <usedMobileApplicationFunctionalities>
@@ -49,11 +51,16 @@
   <styleItems>StyleItem.ИтогиФонГруппы</styleItems>
   <styleItems>StyleItem.НеназначенноеПравоДоступаЦвет</styleItems>
   <styleItems>StyleItem.ПользовательВыбранный</styleItems>
+  <styleItems>StyleItem.ПоясняющийОшибкуТекст</styleItems>
   <styleItems>StyleItem.ПоясняющийТекст</styleItems>
+  <styleItems>StyleItem.ПросроченныеДанныеЦвет</styleItems>
   <styleItems>StyleItem.РазрешенноеПравоДоступаЦвет</styleItems>
+  <styleItems>StyleItem.ТекстЗапрещеннойЯчейкиЦвет</styleItems>
   <styleItems>StyleItem.ФайлЗанятыйТекущимПользователем</styleItems>
   <styleItems>StyleItem.ФонУправляющегоПоля</styleItems>
+  <styleItems>StyleItem.ЦветОсобогоТекстаСтиль</styleItems>
   <styleItems>StyleItem.ЦветТекстаНевыбраннойКартинки</styleItems>
+  <styleItems>StyleItem.ЦветФонаПодсказкиСтиль</styleItems>
   <commonPictures>CommonPicture.БыстрыеНастройкиОтчета</commonPictures>
   <commonPictures>CommonPicture.БыстрыйДоступ</commonPictures>
   <commonPictures>CommonPicture.БыстрыйДоступСФлажком</commonPictures>
@@ -182,29 +189,48 @@
   <commonPictures>CommonPicture.ШиринаКолонки</commonPictures>
   <commonPictures>CommonPicture.ЭлектронноеПисьмо</commonPictures>
   <sessionParameters>SessionParameter.АвторизованныйПользователь</sessionParameters>
+  <sessionParameters>SessionParameter.БуферОбмена</sessionParameters>
+  <sessionParameters>SessionParameter.ВерсияРасширений</sessionParameters>
+  <sessionParameters>SessionParameter.ВыполняетсяОбновлениеИБ</sessionParameters>
+  <sessionParameters>SessionParameter.КлючДанныхПовторногоИспользования</sessionParameters>
   <sessionParameters>SessionParameter.ОбновлениеСправочниковПользователей</sessionParameters>
+  <sessionParameters>SessionParameter.ПараметрыКлиентаНаСервере</sessionParameters>
+  <sessionParameters>SessionParameter.ПараметрыОбработчикаОбновления</sessionParameters>
+  <sessionParameters>SessionParameter.ПодключенныеРасширения</sessionParameters>
   <sessionParameters>SessionParameter.ТекущийВнешнийПользователь</sessionParameters>
   <sessionParameters>SessionParameter.ТекущийПользователь</sessionParameters>
+  <sessionParameters>SessionParameter.УстановленныеРасширения</sessionParameters>
   <roles>Role.Администратор</roles>
   <roles>Role.АдминистраторСистемы</roles>
+  <roles>Role.Администрирование</roles>
   <roles>Role.БазовыеПраваБСП</roles>
   <roles>Role.БазовыеПраваВнешнихПользователейБСП</roles>
+  <roles>Role.ВыводНаПринтерФайлБуферОбмена</roles>
   <roles>Role.ДобавлениеИзменениеВнешнихПользователей</roles>
   <roles>Role.ДобавлениеИзменениеПапокИФайлов</roles>
   <roles>Role.ДобавлениеИзменениеПапокИФайловВнешнимиПользователями</roles>
   <roles>Role.ДобавлениеИзменениеПользователей</roles>
+  <roles>Role.ЗапускAutomation</roles>
+  <roles>Role.ЗапускВебКлиента</roles>
+  <roles>Role.ЗапускВнешнегоСоединения</roles>
+  <roles>Role.ЗапускМобильногоКлиента</roles>
+  <roles>Role.ЗапускТолстогоКлиента</roles>
+  <roles>Role.ЗапускТонкогоКлиента</roles>
   <roles>Role.ИзменениеУчастниковГруппДоступа</roles>
+  <roles>Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</roles>
   <roles>Role.НастройкаСинхронизацииФайлов</roles>
+  <roles>Role.ОбновлениеКонфигурацииБазыДанных</roles>
   <roles>Role.ПолныеПрава</roles>
   <roles>Role.Пользователь</roles>
+  <roles>Role.РежимТехническогоСпециалиста</roles>
   <roles>Role.СохранениеДанныхПользователя</roles>
   <roles>Role.ЧтениеВнешнихПользователей</roles>
-  <commonModules>CommonModule.АвтотестСинхронизации</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластера</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераCOM</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераRAS</commonModules>
   <commonModules>CommonModule.ВнешниеПользователи</commonModules>
   <commonModules>CommonModule.ВнешниеПользователиКлиент</commonModules>
+  <commonModules>CommonModule.Диагностика</commonModules>
   <commonModules>CommonModule.ДлительныеОперации</commonModules>
   <commonModules>CommonModule.ДлительныеОперацииВызовСервера</commonModules>
   <commonModules>CommonModule.ДлительныеОперацииКлиент</commonModules>
@@ -222,6 +248,7 @@
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыГлобальный</commonModules>
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыКлиент</commonModules>
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыКлиентПереопределяемый</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазыМузыка</commonModules>
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыПереопределяемый</commonModules>
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыСлужебный</commonModules>
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыСлужебныйВызовСервера</commonModules>
@@ -312,7 +339,9 @@
   <eventSubscriptions>EventSubscription.ОбработкаПроверкиЗаполненияПрисоединенногоФайла</eventSubscriptions>
   <eventSubscriptions>EventSubscription.СкопироватьРеквизитыВерсииФайловВФайл</eventSubscriptions>
   <eventSubscriptions>EventSubscription.УстановитьПометкуУдаленияПрисоединенныхФайлов</eventSubscriptions>
+  <scheduledJobs>ScheduledJob.ЗаполнениеПараметровРаботыРасширений</scheduledJobs>
   <scheduledJobs>ScheduledJob.ИзвлечениеТекста</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ОтправкаСерверныхОповещенийКлиентам</scheduledJobs>
   <scheduledJobs>ScheduledJob.ОчисткаНенужныхФайлов</scheduledJobs>
   <scheduledJobs>ScheduledJob.ПереносФайловМеждуОперационнымХранилищемИФайловымАрхивом</scheduledJobs>
   <scheduledJobs>ScheduledJob.РезервноеКопированиеВстроенногоХранилищаДвоичныхДанных</scheduledJobs>
@@ -425,6 +454,7 @@
   <constants>Constant.ХранитьФайлыВТомах</constants>
   <constants>Constant.ХранитьФайлыВТомахНаДиске</constants>
   <commonForms>CommonForm.АвторизацияЯндексМузыки</commonForms>
+  <commonForms>CommonForm.Вопрос</commonForms>
   <commonForms>CommonForm.ВосстановлениеПаролей</commonForms>
   <commonForms>CommonForm.ВходВПрограммуЗапрещен</commonForms>
   <commonForms>CommonForm.ВыборДействияПриОбнаруженииОтличийФайла</commonForms>
@@ -532,9 +562,11 @@
   <dataProcessors>DataProcessor.НастройкиПользователей</dataProcessors>
   <dataProcessors>DataProcessor.ПереносФайлов</dataProcessors>
   <dataProcessors>DataProcessor.РаботаСФайлами</dataProcessors>
+  <dataProcessors>DataProcessor.РезультатыОбновленияПрограммы</dataProcessors>
   <dataProcessors>DataProcessor.СинхронизацияЯндексМузыки</dataProcessors>
   <dataProcessors>DataProcessor.Сканирование</dataProcessors>
   <dataProcessors>DataProcessor.УправлениеХранилищемДвоичныхДанных</dataProcessors>
+  <informationRegisters>InformationRegister.ВерсииПодсистем</informationRegisters>
   <informationRegisters>InformationRegister.ГруппыЗначенийДоступа</informationRegisters>
   <informationRegisters>InformationRegister.ДополнительныеСведения</informationRegisters>
   <informationRegisters>InformationRegister.ЖурналСинхронизации</informationRegisters>
@@ -552,6 +584,7 @@
   <informationRegisters>InformationRegister.КлючиДоступаНаборовГруппДоступа</informationRegisters>
   <informationRegisters>InformationRegister.КлючиДоступаПользователей</informationRegisters>
   <informationRegisters>InformationRegister.КодировкиФайлов</informationRegisters>
+  <informationRegisters>InformationRegister.КэшПрограммныхИнтерфейсов</informationRegisters>
   <informationRegisters>InformationRegister.МестаХраненияДвоичныхДанных</informationRegisters>
   <informationRegisters>InformationRegister.НаборыЗначенийДоступа</informationRegisters>
   <informationRegisters>InformationRegister.НаличиеФайлов</informationRegisters>
@@ -564,7 +597,11 @@
   <informationRegisters>InformationRegister.ОбновлениеКлючейДоступаКДанным</informationRegisters>
   <informationRegisters>InformationRegister.ОбновлениеКлючейДоступаПользователей</informationRegisters>
   <informationRegisters>InformationRegister.ОбновлениеКлючейДоступаТекущиеЗадания</informationRegisters>
+  <informationRegisters>InformationRegister.ОбработчикиОбновления</informationRegisters>
   <informationRegisters>InformationRegister.ПараметрыОграниченияДоступа</informationRegisters>
+  <informationRegisters>InformationRegister.ПараметрыРаботыВерсийРасширений</informationRegisters>
+  <informationRegisters>InformationRegister.ПараметрыРаботыПрограммы</informationRegisters>
+  <informationRegisters>InformationRegister.ПериодическиеСерверныеОповещения</informationRegisters>
   <informationRegisters>InformationRegister.ПраваРолей</informationRegisters>
   <informationRegisters>InformationRegister.РабочиеКаталогиФайлов</informationRegisters>
   <informationRegisters>InformationRegister.СведенияОПользователях</informationRegisters>

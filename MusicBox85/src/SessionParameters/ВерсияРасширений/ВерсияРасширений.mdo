@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3b52013c-b943-42cc-9f13-e3adf0196d6c">
+  <name>ВерсияРасширений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Версия расширений</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ВерсииРасширений</types>
+  </type>
+</mdclass:SessionParameter>

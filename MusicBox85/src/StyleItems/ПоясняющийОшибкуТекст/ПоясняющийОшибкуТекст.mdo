@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0fdde558-aafd-4f3c-b5f7-23dec931a279">
+  <name>ПоясняющийОшибкуТекст</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поясняющий ошибку текст</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorDef">
+      <red>192</red>
+      <green>192</green>
+      <blue>192</blue>
+    </value>
+  </value>
+</mdclass:StyleItem>
+

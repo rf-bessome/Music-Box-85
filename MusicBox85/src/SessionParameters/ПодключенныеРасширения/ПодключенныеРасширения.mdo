@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4417cb91-9492-44cb-83c4-1a6b83a2d830">
+  <name>ПодключенныеРасширения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подключенные расширения</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+</mdclass:SessionParameter>

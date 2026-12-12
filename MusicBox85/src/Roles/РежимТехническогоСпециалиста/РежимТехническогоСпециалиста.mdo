@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51d23ad4-c952-443f-9925-31e4ce4068ee">
+  <name>РежимТехническогоСпециалиста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Режим технического специалиста</value>
+  </synonym>
+</mdclass:Role>

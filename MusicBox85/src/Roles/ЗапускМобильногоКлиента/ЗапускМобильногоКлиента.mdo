@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="89fe0ada-da95-44e8-aa4d-0143d6c8ef59">
+  <name>ЗапускМобильногоКлиента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запуск мобильного клиента</value>
+  </synonym>
+</mdclass:Role>

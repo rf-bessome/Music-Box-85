@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6a59040b-2706-4663-b3d3-d3289b50eba1">
+  <producedTypes>
+    <selectionType typeId="9524e3eb-5f9b-4030-97e7-2f5538b15ec0" valueTypeId="f68c777b-83df-4aa6-bad1-8d66f6c4eba5"/>
+    <listType typeId="28ba51ec-a258-4081-ab6e-e9f5ea27bf58" valueTypeId="072ba734-ffc3-43d2-bcb5-f0179fa6a07d"/>
+    <managerType typeId="7fc0283a-0309-407c-9de5-0ff5fc5ae54f" valueTypeId="0fab4032-9aea-4a6d-ae02-911c2d3921c6"/>
+    <recordSetType typeId="c0a26dca-ecdf-484c-ad3b-4e9c5c878b42" valueTypeId="f25cd9f8-4868-46bb-b649-d6e88f96eb53"/>
+    <recordKeyType typeId="3d4cccfb-ef05-457b-bd7d-f917644e7eff" valueTypeId="9b07a760-aeb0-4160-8dd4-94b545bcf6d5"/>
+    <recordType typeId="853199b1-b2a7-46c6-8b44-c428fe8b735b" valueTypeId="507355e7-9381-48bc-bd91-8a58935ca807"/>
+    <recordManagerType typeId="7c6562f6-cc80-4074-adeb-624bdafc1987" valueTypeId="54f3f87a-cbb5-4b25-aa6f-4ac168fb2105"/>
+  </producedTypes>
+  <name>КэшПрограммныхИнтерфейсов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кэш программных интерфейсов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Данные кэша</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Данные кэша</value>
+  </listPresentation>
+  <resources uuid="e76484cf-15af-4a8c-a93c-2927afd48cc0">
+    <name>ДатаОбновления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата обновления</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="61d237f0-e52d-4b54-b86e-442da8468be9">
+    <name>Данные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="f58a9440-3000-412b-8455-255f296a281b">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>400</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="da24d47f-12ae-4217-854f-a6f7686e05e2">
+    <name>ТипДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип данных</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипыДанныхКэшаПрограммныхИнтерфейсов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

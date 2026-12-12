@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6cd7c6a7-8701-43ad-af08-5c3ce4d72011">
+  <name>ЦветОсобогоТекстаСтиль</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цвет особого текста стиль</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorDef">
+      <red>192</red>
+      <green>192</green>
+      <blue>192</blue>
+    </value>
+  </value>
+</mdclass:StyleItem>

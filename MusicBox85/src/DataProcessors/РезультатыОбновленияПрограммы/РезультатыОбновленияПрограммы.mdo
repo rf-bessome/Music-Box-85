@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb74ebf0-a9c6-4c4c-b279-5a46f40ea0d3">
+  <producedTypes>
+    <objectType typeId="adf77f5f-2488-4158-abed-c692629e3b05" valueTypeId="eb4f67ca-689f-48f4-bcec-8cbcb185602e"/>
+    <managerType typeId="3b3485f7-0144-47c6-82d0-d9b0e1b34e85" valueTypeId="2cfa277b-6a32-4485-bc14-94f5256aba47"/>
+  </producedTypes>
+  <name>РезультатыОбновленияПрограммы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результаты обновления приложения</value>
+  </synonym>
+  <comment>АПК:78-выкл для вызова различных этапов обновления</comment>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="d24170d7-5477-4ec8-acd2-0de8bd2067d6">
+    <name>ОбновлениеВерсииПрограммы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновление версии приложения</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>
