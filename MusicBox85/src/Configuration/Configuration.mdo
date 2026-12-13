@@ -32,7 +32,6 @@
   <dataLockControlMode>Managed</dataLockControlMode>
   <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
   <modalityUseMode>DontUse</modalityUseMode>
-  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
   <compatibilityMode>8.5.1</compatibilityMode>
   <languages uuid="eed42bcf-1e8c-4870-8420-3d158a022160">
     <name>Русский</name>
@@ -325,6 +324,7 @@
   <commonModules>CommonModule.ФайловаяСистемаКлиент</commonModules>
   <commonModules>CommonModule.ФайловаяСистемаСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.ФайловаяСистемаСлужебныйКлиентСервер</commonModules>
+  <commonModules>CommonModule.ФайлыСерверAPI</commonModules>
   <commonModules>CommonModule.ФизическиеЛицаКлиентСервер</commonModules>
   <commonModules>CommonModule.ФизическиеЛицаКлиентСерверЛокализация</commonModules>
   <commonModules>CommonModule.ХранилищеФайлов</commonModules>
@@ -332,6 +332,7 @@
   <commonModules>CommonModule.ЯндексМузыкаКлиент</commonModules>
   <commonModules>CommonModule.ЯндексМузыкаСинхронизация</commonModules>
   <commonModules>CommonModule.ЯндексМузыкаСлужебный</commonModules>
+  <httpServices>HTTPService.ФайлыAPI</httpServices>
   <eventSubscriptions>EventSubscription.ВыполнитьДействияПередЗаписьюПрисоединенногоФайла</eventSubscriptions>
   <eventSubscriptions>EventSubscription.ВыполнитьДействияПередУдалениемПрисоединенногоФайла</eventSubscriptions>
   <eventSubscriptions>EventSubscription.ВыполнитьДействияПриЗаписиПрисоединенногоФайла</eventSubscriptions>
@@ -453,6 +454,7 @@
   <constants>Constant.УдалитьНастройкиВходаПользователей</constants>
   <constants>Constant.ХранитьФайлыВТомах</constants>
   <constants>Constant.ХранитьФайлыВТомахНаДиске</constants>
+  <constants>Constant.ШаблонИмениФайла</constants>
   <commonForms>CommonForm.АвторизацияЯндексМузыки</commonForms>
   <commonForms>CommonForm.Вопрос</commonForms>
   <commonForms>CommonForm.ВосстановлениеПаролей</commonForms>
@@ -598,6 +600,7 @@
   <informationRegisters>InformationRegister.ОбновлениеКлючейДоступаПользователей</informationRegisters>
   <informationRegisters>InformationRegister.ОбновлениеКлючейДоступаТекущиеЗадания</informationRegisters>
   <informationRegisters>InformationRegister.ОбработчикиОбновления</informationRegisters>
+  <informationRegisters>InformationRegister.ОтправленныеСерверныеОповещения</informationRegisters>
   <informationRegisters>InformationRegister.ПараметрыОграниченияДоступа</informationRegisters>
   <informationRegisters>InformationRegister.ПараметрыРаботыВерсийРасширений</informationRegisters>
   <informationRegisters>InformationRegister.ПараметрыРаботыПрограммы</informationRegisters>

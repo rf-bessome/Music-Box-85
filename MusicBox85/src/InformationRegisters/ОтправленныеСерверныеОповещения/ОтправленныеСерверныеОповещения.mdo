@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ffe0516e-f4fa-41aa-b187-2d716e9ce633">
+  <producedTypes>
+    <selectionType typeId="1558d94c-8c6e-4366-ab76-bb517281fb1e" valueTypeId="ff8e4f11-6717-4555-a3a7-2aac26ff2651"/>
+    <listType typeId="aadd5245-9bfe-475e-8c7d-c725998ba1de" valueTypeId="2b9434f6-298d-4231-bf40-a12bacb289ff"/>
+    <managerType typeId="843a313a-0218-4d2e-8c7d-9328d673591a" valueTypeId="552cbeaa-4cc7-4101-b926-de02e81a14eb"/>
+    <recordSetType typeId="6e74ef36-aec4-4e57-a18e-f6a725983f77" valueTypeId="ed2aaa64-1686-4d6a-ad27-a0962e456c1a"/>
+    <recordKeyType typeId="da5589a5-1d62-4a60-acb6-7d582bf4f331" valueTypeId="7b6d1108-16ed-439f-9dc1-e92c7747895e"/>
+    <recordType typeId="3a84109e-2b87-4888-9d52-f0a82793858b" valueTypeId="cd70d34a-e0bf-4c30-8f68-2a4de33fa20b"/>
+    <recordManagerType typeId="6457db97-e455-4625-9105-2b1f0e97a589" valueTypeId="5bc87435-da8e-45e0-bbd2-1706690fa817"/>
+  </producedTypes>
+  <name>ОтправленныеСерверныеОповещения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отправленные серверные оповещения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Отправленное серверное оповещение</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Отправленные серверные оповещения</value>
+  </listPresentation>
+  <resources uuid="721f769e-a630-4dd7-9f97-c336745e1de8">
+    <name>СодержимоеОповещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Содержимое оповещения</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="54380a4b-d636-4572-89c8-724dd8499992">
+    <name>ДатаДобавления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата добавления</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="98a1daa8-83f8-47ef-8d91-ff2bf95e1ea5">
+    <name>ДатаДобавленияМиллисекунды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата добавления (миллисекунды)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="496c3248-63d0-4060-bb30-7970c58ac62a">
+    <name>ОтсрочкаЗаписиВСистемуВзаимодействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсрочка записи в систему взаимодействия</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <scale>1</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="7ccab794-8acd-4421-a1c7-54fccd38539f">
+    <name>ДатаЗаписиВСистемуВзаимодействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата записи в систему взаимодействия</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="73c9c2fc-6547-40ea-a72a-eadf5ec5d888">
+    <name>ДатаЗаписиВСистемуВзаимодействияМиллисекунды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата записи в систему взаимодействия (миллисекунды)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="7be21cc8-d0db-4e99-a4f5-1f18b7203ea3">
+    <name>ИдентификаторГруппы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор группы</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="82b2c6f3-63d2-4714-ad62-406f4facb802">
+    <name>ВидОповещенияВГруппе</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид оповещения в группе</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="b55ba61d-db92-4a1f-a554-0c94de6db163">
+    <name>Адресаты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адресаты</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="efd98779-0889-4d96-b8de-e4b237fbd2c7">
+    <name>ИдентификаторОповещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор оповещения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

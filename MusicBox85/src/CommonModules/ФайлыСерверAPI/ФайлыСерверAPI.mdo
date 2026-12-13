@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="68136e1d-2d18-4ef7-8aa1-32300c52dfff">
+  <name>ФайлыСерверAPI</name>
+  <synonym>
+    <key>ru</key>
+    <value>Файлы Сервер API</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

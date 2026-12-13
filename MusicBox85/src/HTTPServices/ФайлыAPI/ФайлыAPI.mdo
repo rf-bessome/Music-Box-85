@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c5146a5c-ce6f-45a9-a793-1b392d33955a">
+  <name>ФайлыAPI</name>
+  <synonym>
+    <key>ru</key>
+    <value>Файлы API</value>
+  </synonym>
+  <rootURL>files</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="2b2693b5-8629-4924-963d-d7e6e75a9ded">
+    <name>Root</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список файлов</value>
+    </synonym>
+    <template>/*</template>
+    <methods uuid="011fe597-861b-4cad-9695-f166959b1f30">
+      <name>Get</name>
+      <handler>ОбработатьЗапрос</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

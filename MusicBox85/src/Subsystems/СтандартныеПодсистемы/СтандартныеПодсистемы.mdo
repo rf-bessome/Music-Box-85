@@ -6,5 +6,5 @@
     <value>Стандартные подсистемы</value>
   </synonym>
   <includeHelpInContents>true</includeHelpInContents>
-  <includeInCommandInterface>true</includeInCommandInterface>
+  <subsystems>РаботаСФайлами</subsystems>
 </mdclass:Subsystem>
