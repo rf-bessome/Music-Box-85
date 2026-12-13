@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>MusicBox — библиотека</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="login-screen" class="login-screen">
+	<form id="login-form" class="login-card" autocomplete="on">
+		<h1>MusicBox</h1>
+		<p class="login-hint">Вход в библиотеку файлов</p>
+		<label>
+			<span>Пользователь</span>
+			<input id="login-user" name="username" type="text" required autocomplete="username" value="Администратор">
+		</label>
+		<label>
+			<span>Пароль</span>
+			<input id="login-password" name="password" type="password" required autocomplete="current-password">
+		</label>
+		<button type="submit" id="login-submit">Войти</button>
+		<p id="login-error" class="login-error" hidden></p>
+	</form>
+</div>
+
+<div id="app" class="app" hidden>
+	<header class="toolbar">
+		<div class="toolbar-brand">MusicBox</div>
+		<input id="search" class="search" type="search" placeholder="Поиск по треку, артисту, альбому" autocomplete="off">
+		<select id="extension" class="extension">
+			<option value="">все форматы</option>
+			<option value="mp3">mp3</option>
+			<option value="flac">flac</option>
+		</select>
+		<button id="refresh" class="btn">Обновить</button>
+		<button id="logout" class="btn btn-ghost">Выйти</button>
+	</header>
+
+	<div class="statusbar">
+		<span id="status">Загрузка…</span>
+		<span id="selection-info" class="selection-info" hidden>
+			Отмечено: <b id="selected-count">0</b>
+			<button id="download-selected" class="btn btn-small">Скачать отмеченные</button>
+			<button id="clear-selection" class="btn btn-small btn-ghost">Снять отметки</button>
+		</span>
+	</div>
+
+	<main class="content">
+		<table class="files">
+			<thead>
+			<tr>
+				<th class="col-check"><input type="checkbox" id="check-all" title="Отметить все"></th>
+				<th class="col-name">Файл</th>
+				<th class="col-owner">Владелец</th>
+				<th class="col-size">Размер</th>
+				<th class="col-date">Создан</th>
+				<th class="col-actions"></th>
+			</tr>
+			</thead>
+			<tbody id="files-body"></tbody>
+		</table>
+		<p id="empty" class="empty" hidden>Ничего не найдено</p>
+	</main>
+
+	<footer class="player">
+		<div class="player-info">
+			<div id="player-title" class="player-title">Трек не выбран</div>
+			<div id="player-sub" class="player-sub"></div>
+		</div>
+		<audio id="audio" controls preload="none"></audio>
+	</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
