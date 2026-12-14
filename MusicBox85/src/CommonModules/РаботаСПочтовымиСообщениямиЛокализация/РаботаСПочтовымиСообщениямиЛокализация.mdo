@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="233989d3-4bb1-4c20-9c69-a1d8a947f9fd">
+  <name>РаботаСПочтовымиСообщениямиЛокализация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с почтовыми сообщениями локализация</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -224,9 +224,19 @@
   <roles>Role.РежимТехническогоСпециалиста</roles>
   <roles>Role.СохранениеДанныхПользователя</roles>
   <roles>Role.ЧтениеВнешнихПользователей</roles>
+  <commonModules>CommonModule.АвтотестОбложкиПолныеПрава</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластера</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераCOM</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераRAS</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетов</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовВызовСервера</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовКлиент</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовКлиентСервер</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовПереопределяемый</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовПовтИсп</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовСлужебный</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовСлужебныйКлиент</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.ВнешниеПользователи</commonModules>
   <commonModules>CommonModule.ВнешниеПользователиКлиент</commonModules>
   <commonModules>CommonModule.Диагностика</commonModules>
@@ -262,6 +272,11 @@
   <commonModules>CommonModule.ОбщегоНазначенияПереопределяемый</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияСлужебныйКлиентСервер</commonModules>
+  <commonModules>CommonModule.ОтчетыКлиент</commonModules>
+  <commonModules>CommonModule.ОтчетыКлиентПереопределяемый</commonModules>
+  <commonModules>CommonModule.ОтчетыКлиентСервер</commonModules>
+  <commonModules>CommonModule.ОтчетыПереопределяемый</commonModules>
+  <commonModules>CommonModule.ОтчетыСервер</commonModules>
   <commonModules>CommonModule.ПервыйВходСлужебный</commonModules>
   <commonModules>CommonModule.ПодсистемыКонфигурацииПереопределяемый</commonModules>
   <commonModules>CommonModule.Пользователи</commonModules>
@@ -272,6 +287,15 @@
   <commonModules>CommonModule.ПользователиСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.ПользователиСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.ПользователиСлужебныйПовтИсп</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениями</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениямиВызовСервера</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениямиКлиент</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениямиКлиентПереопределяемый</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениямиЛокализация</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениямиПереопределяемый</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениямиСлужебный</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениямиСлужебныйКлиент</commonModules>
+  <commonModules>CommonModule.РаботаСПочтовымиСообщениямиСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.РаботаСФайлами</commonModules>
   <commonModules>CommonModule.РаботаСФайламиВТомахСлужебный</commonModules>
   <commonModules>CommonModule.РаботаСФайламиВХранилищеДвоичныхДанныхСлужебный</commonModules>
@@ -318,8 +342,23 @@
   <commonModules>CommonModule.УправлениеДоступомСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.УправлениеДоступомСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.УправлениеДоступомСлужебныйПовтИсп</commonModules>
+  <commonModules>CommonModule.УправлениеКолонтитулами</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформацией</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейКлиентЛокализация</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейКлиентСервер</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейЛокализация</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейПереопределяемый</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебный</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебныйВызовСервера</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебныйПовтИсп</commonModules>
   <commonModules>CommonModule.УправлениеМузыкойВызовСервера</commonModules>
   <commonModules>CommonModule.УправлениеМузыкойКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствами</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствамиКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствамиПереопределяемый</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствамиПовтИсп</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствамиСлужебный</commonModules>
   <commonModules>CommonModule.ФайловаяСистема</commonModules>
   <commonModules>CommonModule.ФайловаяСистемаКлиент</commonModules>
   <commonModules>CommonModule.ФайловаяСистемаСлужебныйКлиент</commonModules>
@@ -342,6 +381,7 @@
   <eventSubscriptions>EventSubscription.УстановитьПометкуУдаленияПрисоединенныхФайлов</eventSubscriptions>
   <scheduledJobs>ScheduledJob.ЗаполнениеПараметровРаботыРасширений</scheduledJobs>
   <scheduledJobs>ScheduledJob.ИзвлечениеТекста</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ОбновлениеПредопределенныхВариантовОтчетов</scheduledJobs>
   <scheduledJobs>ScheduledJob.ОтправкаСерверныхОповещенийКлиентам</scheduledJobs>
   <scheduledJobs>ScheduledJob.ОчисткаНенужныхФайлов</scheduledJobs>
   <scheduledJobs>ScheduledJob.ПереносФайловМеждуОперационнымХранилищемИФайловымАрхивом</scheduledJobs>
@@ -591,6 +631,7 @@
   <informationRegisters>InformationRegister.НаборыЗначенийДоступа</informationRegisters>
   <informationRegisters>InformationRegister.НаличиеФайлов</informationRegisters>
   <informationRegisters>InformationRegister.НаследованиеНастроекПравОбъектов</informationRegisters>
+  <informationRegisters>InformationRegister.НастройкиВариантовОтчетов</informationRegisters>
   <informationRegisters>InformationRegister.НастройкиОчисткиФайлов</informationRegisters>
   <informationRegisters>InformationRegister.НастройкиПравОбъектов</informationRegisters>
   <informationRegisters>InformationRegister.НастройкиРаботыСФайловымАрхивом</informationRegisters>
@@ -610,6 +651,7 @@
   <informationRegisters>InformationRegister.СведенияОПользователях</informationRegisters>
   <informationRegisters>InformationRegister.СведенияОФайлах</informationRegisters>
   <informationRegisters>InformationRegister.СведенияОХраненииДедуплицированныхФайлов</informationRegisters>
+  <informationRegisters>InformationRegister.СнимкиОтчетов</informationRegisters>
   <informationRegisters>InformationRegister.СоставыГруппПользователей</informationRegisters>
   <informationRegisters>InformationRegister.СостояниеСинхронизации</informationRegisters>
   <informationRegisters>InformationRegister.СтатусыСинхронизацииФайловСОблачнымСервисом</informationRegisters>

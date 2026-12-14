@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e9cc6ffe-fda1-4bc5-9824-a559b3cd8bce">
+  <name>УправлениеКонтактнойИнформациейСлужебныйПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управление контактной информацией служебный повт исп</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

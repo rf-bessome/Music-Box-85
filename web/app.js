@@ -5,9 +5,7 @@
  * API: HTTP-сервис ФайлыAPI (rootUrl files) опубликованной базы MusicBox85.
  * Авторизация: Basic, креды живут в sessionStorage текущей вкладки.
  */
-const API_BASE = location.hostname.toLowerCase() === 'srvpsql'
-	? '/musicbox85/hs/files'
-	: '/MusicBox85/hs/files';
+const API_BASE = 'https://repo.dev1c.tech/musicbox85/hs/files';
 
 const STORAGE_KEY = 'musicbox.auth';
 const PAGE_LIMIT = 1000;
@@ -18,6 +16,7 @@ const state = {
 	selected: new Set(),
 	audioUrl: null,
 	currentFile: null,
+	hoverFile: null,
 	loading: false
 };
 
@@ -43,7 +42,9 @@ const el = {
 	checkAll: document.getElementById('check-all'),
 	audio: document.getElementById('audio'),
 	playerTitle: document.getElementById('player-title'),
-	playerSub: document.getElementById('player-sub')
+	playerSub: document.getElementById('player-sub'),
+	coverPreview: document.getElementById('cover-preview'),
+	coverImage: document.getElementById('cover-preview-img')
 };
 
 /* ---------- Авторизация ---------- */
@@ -293,7 +294,82 @@ function renderRow(file) {
 	actionsCell.appendChild(downloadButton);
 
 	row.appendChild(actionsCell);
+
+	if (file.owner && file.owner.id) {
+		row.addEventListener('mouseenter', function (event) { showCoverPreview(file, event); });
+		row.addEventListener('mousemove', moveCoverPreview);
+		row.addEventListener('mouseleave', hideCoverPreview);
+	}
+
 	return row;
+}
+
+/* ---------- Подсказка с обложкой ---------- */
+
+const coverCache = new Map();
+
+function loadCover(ownerId) {
+	if (!coverCache.has(ownerId)) {
+		coverCache.set(ownerId, (async function () {
+			try {
+				const response = await apiFetch('/cover?id=' + encodeURIComponent(ownerId));
+				if (!response.ok) {
+					return null;
+				}
+				return URL.createObjectURL(await response.blob());
+			} catch (error) {
+				return null;
+			}
+		})());
+	}
+	return coverCache.get(ownerId);
+}
+
+async function showCoverPreview(file, event) {
+	state.hoverFile = file;
+	const url = await loadCover(file.owner.id);
+	if (!url || state.hoverFile !== file) {
+		return;
+	}
+	el.coverImage.src = url;
+	el.coverPreview.hidden = false;
+	moveCoverPreview(event);
+}
+
+function moveCoverPreview(event) {
+	if (el.coverPreview.hidden || !event) {
+		return;
+	}
+	const offset = 18;
+	const width = el.coverPreview.offsetWidth || Math.round(window.innerWidth / 5);
+	const height = el.coverPreview.offsetHeight || Math.round(window.innerHeight / 5);
+	let left = event.clientX + offset;
+	let top = event.clientY + offset;
+	if (left + width > window.innerWidth - 8) {
+		left = Math.max(8, event.clientX - width - offset);
+	}
+	if (top + height > window.innerHeight - 8) {
+		top = Math.max(8, event.clientY - height - offset);
+	}
+	el.coverPreview.style.left = left + 'px';
+	el.coverPreview.style.top = top + 'px';
+}
+
+function hideCoverPreview() {
+	state.hoverFile = null;
+	el.coverPreview.hidden = true;
+	el.coverImage.removeAttribute('src');
+}
+
+function clearCoverCache() {
+	coverCache.forEach(function (promise) {
+		promise.then(function (url) {
+			if (url) {
+				URL.revokeObjectURL(url);
+			}
+		});
+	});
+	coverCache.clear();
 }
 
 function updateSelectionInfo() {
@@ -449,6 +525,8 @@ el.logout.addEventListener('click', function () {
 	clearAuth();
 	state.files = [];
 	state.selected.clear();
+	hideCoverPreview();
+	clearCoverCache();
 	if (state.audioUrl) {
 		URL.revokeObjectURL(state.audioUrl);
 		state.audioUrl = null;

@@ -31,19 +31,17 @@
    ```
 2. Открыть `http://srvpsql/musicbox/`.
 
-База публикуется как `srvpsql/musicbox85`; адрес API — `http://srvpsql/musicbox85/hs/files`.
+База публикуется как `srvpsql/musicbox85`; адрес API — `https://repo.dev1c.tech/musicbox85/hs/files`.
 
 ### Адрес API в коде
 
-`app.js`, первые строки:
+`app.js`, строка 8:
 
 ```js
-const API_BASE = location.hostname.toLowerCase() === 'srvpsql'
-	? '/musicbox85/hs/files'
-	: '/MusicBox85/hs/files';
+const API_BASE = 'https://repo.dev1c.tech/musicbox85/hs/files';
 ```
 
-При смене имени публикации поправить это выражение (или задать `API_BASE` константой).
+Адрес задан константой. Так как он указывает на другой origin, чем сайт, публикация должна разрешать CORS-запросы (заголовки `Access-Control-Allow-Origin`, `-Methods`, `-Headers`, `-Credentials` для `Authorization`), иначе браузер заблокирует запросы до ответа сервера.
 
 ## Проверка после развёртывания
 

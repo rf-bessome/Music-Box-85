@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0f681015-9eb6-457c-b736-1f2905d56048">
+  <producedTypes>
+    <selectionType typeId="e5328c58-04af-4fff-a4f5-b101c5a20260" valueTypeId="15dddacb-d4ae-4da5-afb9-9e30f2e8a549"/>
+    <listType typeId="dc95cb9b-4693-4227-b46d-06209feba8e6" valueTypeId="4a88ebfd-6a4e-45a4-a30b-e8c000c0f1b7"/>
+    <managerType typeId="0e81cefe-3856-40ed-9edb-f8ab10d1ffd2" valueTypeId="ae1a3bf4-bc2a-44c0-bad1-5cfa28eaf1b3"/>
+    <recordSetType typeId="e11f7bdf-b16a-476a-9c71-0610caa61fd9" valueTypeId="d8caab64-01b1-49ee-b71f-0189f35436cc"/>
+    <recordKeyType typeId="e8a92d27-7491-4a01-863f-8ffc9bd2169d" valueTypeId="c546d362-20bb-4516-9426-75667ffe3071"/>
+    <recordType typeId="07cfb9df-543d-4883-82f3-4feaa6e3974c" valueTypeId="bb0268b7-80e0-41db-8454-2dad21881546"/>
+    <recordManagerType typeId="4b432b46-7cfa-4d3b-9a92-3c4f7a1ddcb3" valueTypeId="7e39fb6c-5187-43fe-a1cd-938fd3e61395"/>
+  </producedTypes>
+  <name>НастройкиВариантовОтчетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки вариантов отчетов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="6bd85793-5392-4142-87af-df20945647f8">
+    <name>Видимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Видимость</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="08334381-467f-418d-a289-080d6265cff4">
+    <name>БыстрыйДоступ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Быстрый доступ</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="352ab395-c114-4130-a1ad-013572d50b33">
+    <name>Вариант</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вариант</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВариантыОтчетов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="75fe5694-bc4c-4f6a-8a9d-1784b2f249f7">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВнешниеПользователи</types>
+      <types>CatalogRef.ГруппыВнешнихПользователей</types>
+      <types>CatalogRef.ГруппыПользователей</types>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="3ed275e8-1cd6-457d-b916-ff547e8926cd">
+    <name>Подсистема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подсистема</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИдентификаторыОбъектовРасширений</types>
+      <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -32,7 +32,10 @@ curl -u "Администратор:пароль" "http://localhost/MusicBox85/h
 | GET | `/hs/files/content?id=<GUID>` | содержимое файла |
 | GET | `/hs/files/<GUID>/content` | содержимое файла |
 
-GUID — уникальный идентификатор ссылки `Справочник.Файлы`.
+GUID — уникальный идентификатор ссылки sudo mkdir -p /opt/musicbox85
+sudo chown -R <учётка 1С>:<группа> /opt/musicbox85
+sudo chmod 755 /opt/musicbox85
+`Справочник.Файлы`.
 Разбор терпимый: фигурные скобки `{GUID}` отбрасываются, регистр не важен.
 
 ## Параметры строки запроса
