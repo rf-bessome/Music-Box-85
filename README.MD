@@ -11,9 +11,22 @@
 ## Веб-клиент библиотеки (MVP)
 
 Статический HTML5-клиент к REST API файлов — исходники в [`web/`](web): `index.html`, `styles.css`, `app.js`, `README.md`.
-Развёртывание — копирование в `C:\Apache24\htdocs\musicbox`; адрес сайта `http://srvpsql/musicbox/`, API — `http://srvpsql/musicbox85/hs/files`.
+Готовый архив для выкладки — `dist/musicbox-web.zip` (пересобирается из `web/` командой `Compress-Archive`, см. ниже).
 
-Возможности: вход (Basic в `sessionStorage`), список файлов, поиск по треку/артисту/альбому, фильтр по расширению, плеер (`fetch` → `blob`), скачивание одного файла и групповое скачивание отмеченных.
+Развёртывание: содержимое архива копируется в каталог публикации на сервере srvpsql (Linux, Apache):
+- сайт — `https://repo.dev1c.tech/musicbox/` (каталог `htdocs/musicbox` на srvpsql);
+- API — `https://repo.dev1c.tech/musicbox85/hs/files` (проксируется на публикацию 1С `musicbox85`).
+
+Пересборка архива:
+
+```powershell
+Compress-Archive -Path D:\github\music-box-85\web\index.html,
+		D:\github\music-box-85\web\styles.css,
+		D:\github\music-box-85\web\app.js `
+	-DestinationPath D:\github\music-box-85\dist\musicbox-web.zip -Force
+```
+
+Возможности: вход (Basic в `sessionStorage`), список файлов, поиск по треку/артисту/альбому, фильтр по расширению, плеер (`fetch` → `blob`), скачивание одного файла и групповое скачивание отмеченных, превью обложки во всплывающем окне при наведении на строку.
 
 Методика сборки таких клиентов зафиксирована навыком: `D:\github\exPartner\html5-rest-api-client\SKILL.md`.
 
@@ -119,10 +132,10 @@ UI (формы, обработка «СинхронизацияЯндексМу�
 | Track | `artists[].name` | Треки.АртистыПредставление + ТЧ АртистыТрека |
 | Track | `albums[0].id` | Треки.Альбом |
 | Track | `duration_ms` | Треки.ДлительностьМС |
-| Track | `lyrics_available`, `explicit`/`content_warning`, `available`, `available_for_premium_users`, `version`, `isrc`, `r128`, `pub_date`, `cover_uri`, `file_size` | одноимённые реквизиты |
+| Track | `lyrics_available`, `explicit`/`content_warning`, `available`, `available_for_premium_users`, `version`, `isrc`, `r128`, `pub_date`, `coverUri` (ранее ошибочно читался `cover_uri`), `file_size` | одноимённые реквизиты |
 | TrackShort / Like | `timestamp` | ДатаДобавленияВИзбранное |
 | DownloadInfo | `codec`, `bitrate_in_kbps` | Кодек, БитрейтКбитС |
-| Album | `id`, `title`, `artists`, `year`, `release_date`, `type`, `genre`, `track_count`, `cover_uri`, `explicit`, `version`, `description` | Альбомы.* |
+| Album | `id`, `title`, `artists`, `year`, `release_date`, `type`, `genre`, `track_count`, `coverUri`, `explicit`, `version`, `description` | Альбомы.* |
 | Artist | `id`, `name`, `cover.uri`/`og_image`, `genres`, `countries`, `various`, `available`, `description` | Артисты.* |
 | Playlist / Like | `uid`+`kind`, `title`, `owner.name`, `track_count`, `duration_ms`, `cover.uri`, `visibility`, `created`, `modified`, `revision`, `snapshot`, `description`, `tracks[]` | Плейлисты.* + ТЧ ТрекиПлейлиста |
 
@@ -145,7 +158,7 @@ UI (формы, обработка «СинхронизацияЯндексМу�
    - `GET /tracks/{key}/download-info` → выбрать вариант: `preview = Ложь`, MP3 320 → максимальный MP3 → максимальный AAC.
    - `GET download_info_url` (XML: host/path/ts/s) → подпись `MD5("XGRlBW9FXlekgbPrRHuSiA" + path[1:] + s)` (hex, нижний регистр) → `https://{host}/get-mp3/{sign}/{ts}{path}`. Ссылка живёт ~1 минуту — качать сразу.
    - `HTTPСоединение.Получить(Запрос, ПутьКВременномуФайлу)` → `РаботаСФайлами.ДобавитьФайлСДиска(ТрекСсылка, Путь)`.
-   - Обложка: `https://{cover_uri с %%→400x400}` → временный .jpg → `ДобавитьФайлСДиска`.
+   - Обложка: `https://{coverUri с %%→400x400}` → временный .jpg → `ДобавитьФайлСДиска` (ключ API — `coverUri`; при пустом значении у трека берётся обложка альбома).
    - Текст: `GET /tracks/{key}/supplement` → `lyrics.full_lyrics` → временный .txt (UTF-8) → `ДобавитьФайлСДиска`.
    - Записать в карточку ссылки на файлы, кодек, битрейт, размер, `СтатусЗагрузки = Загружен`, `ДатаСинхронизации`.
    - Ошибка по треку → `СтатусЗагрузки = Ошибка`, `ТекстОшибки`, запись в журнал; синхронизация продолжается.

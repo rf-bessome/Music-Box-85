@@ -279,6 +279,27 @@ body {
 	color: var(--text-dim);
 }
 
+/* ---------- Подсказка с обложкой ---------- */
+
+.cover-preview {
+	position: fixed;
+	z-index: 20;
+	width: 20vw;
+	height: 20vh;
+	pointer-events: none;
+}
+
+.cover-preview[hidden] {
+	display: none;
+}
+
+.cover-preview img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
 /* ---------- Плеер ---------- */
 
 .player {
